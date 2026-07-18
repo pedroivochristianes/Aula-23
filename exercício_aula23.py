@@ -24,7 +24,7 @@ curtose_itens_vendidos = df['itens_vendidos'].kurtosis()
 assimetria_itens_vendidos = df['itens_vendidos'].skew()
 variancia_itens_vendidos = df['itens_vendidos'].var(ddof=1)
 distancia_itens_vendidos = variancia_itens_vendidos / (media_itens_vendidos ** 2)
-print(f"Coluna itens vendidos. \nMedia: {media_itens_vendidos}\n Mediana: {mediana_itens_vendidos}\n Curtose: {curtose_itens_vendidos}\n Assimetria: {assimetria_itens_vendidos}\n Distância: {distancia_itens_vendidos}")
+print(f"Coluna itens vendidos. \n Media: {media_itens_vendidos}\n Mediana: {mediana_itens_vendidos}\n Curtose: {curtose_itens_vendidos}\n Assimetria: {assimetria_itens_vendidos}\n Distância: {distancia_itens_vendidos}")
 
 # Informações da coluna custo operacional 
 media_custo_operacional = df["custo_operacional"].mean()
@@ -33,5 +33,5 @@ curtose_custo_operacional = df['custo_operacional'].kurtosis()
 assimetria_custo_operacional = df['custo_operacional'].skew()
 variancia_custo_operacional = df['custo_operacional'].var(ddof=1)
 distancia_custo_operacional = variancia_custo_operacional / (media_custo_operacional ** 2)
-print(f"Coluna custo operacional. \nMedia: {media_custo_operacional}\n Mediana: {mediana_custo_operacional}\n Curtose: {curtose_custo_operacional}\n Assimetria: {assimetria_custo_operacional}\n Distância: {distancia_custo_operacional}")
+print(f"Coluna custo operacional. \n Media: {media_custo_operacional}\n Mediana: {mediana_custo_operacional}\n Curtose: {curtose_custo_operacional}\n Assimetria: {assimetria_custo_operacional}\n Distância: {distancia_custo_operacional}")
 
